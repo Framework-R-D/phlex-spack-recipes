@@ -40,6 +40,7 @@ class Phlex(CMakePackage, FnalGithubPackage):
     version("develop", branch="main", get_full_repo=True)
 
     # Released versions
+    version("0.5.0", sha256="4d6ec0dab9de2eb93e260f369b68769874ea99d00d688cf0a7d1d2d2559dbff3")
     version("0.4.3", sha256="2dd95ed463971221c3f8d58893729ebdcd79d1da12d891038237b0eab872a864")
     version("0.4.2", sha256="117fa5cf2d9cb1cdd43c157f5961758e3e4fec60951b637743dcdfd6a3e1a393")
     version("0.4.1", sha256="0067d84f3c132a63f5c5a447efac706ae3b79e841733024ea51e7428fd9dd670")
